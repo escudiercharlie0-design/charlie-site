@@ -10,35 +10,92 @@
   </head>
   <body>
     <canvas id="field" aria-hidden="true"></canvas>
+
     <header class="topbar">
-      <a class="brand" href="#" aria-label="Accueil"><span class="brand-mark"></span><span>CHARLIE / 001</span></a>
-      <button class="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span>MENU</span><i></i></button>
+      <a class="brand" href="#" aria-label="Accueil">
+        <span class="brand-mark"></span>
+        <span>CHARLIE / 001</span>
+      </a>
+      <button class="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span>MENU</span>
+        <i></i>
+      </button>
     </header>
+
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <div class="signal" aria-label="Système actif"><span class="signal-dot"></span><span>SYSTÈME ACTIF</span></div>
-        <h1 id="hero-title"><span>Je transforme</span><span>les idées en</span><span class="accent">expériences.</span></h1>
+        <div class="signal" aria-label="Système actif">
+          <span class="signal-dot"></span>
+          <span>SYSTÈME ACTIF</span>
+        </div>
+
+        <h1 id="hero-title">
+          <span>Je transforme</span>
+          <span>les idées en</span>
+          <span class="accent">expériences.</span>
+        </h1>
+
         <p class="intro">Direction créative × Technologie × Intelligence artificielle</p>
-        <a class="explore" href="#experiments"><span>Explorer</span><span class="arrow" aria-hidden="true">↘</span></a>
-        <div class="coordinates" aria-hidden="true"><span>48.8566° N</span><span>02.3522° E</span></div>
+
+        <a class="explore" href="#experiments">
+          <span>Explorer</span>
+          <span class="arrow" aria-hidden="true">↘</span>
+        </a>
+
+        <div class="coordinates" aria-hidden="true">
+          <span>48.8566° N</span>
+          <span>02.3522° E</span>
+        </div>
       </section>
+
       <section id="experiments" class="experiments">
-        <div class="section-heading"><p>01 — SÉLECTION</p><h2>Expériences récentes</h2></div>
+        <div class="section-heading">
+          <p>01 — SÉLECTION</p>
+          <h2>Expériences récentes</h2>
+        </div>
+
         <div class="cards">
-          <article class="card card-light">
-            <div class="card-head"><span>01</span><span>GÉNÉRATIF</span></div>
-            <div class="orb" aria-hidden="true"><div class="orb-ring ring-a"></div><div class="orb-ring ring-b"></div><div class="orb-core"></div></div>
-            <div class="card-foot"><h3>Formes vivantes</h3><span>↗</span></div>
+          <article class="card card-light" data-project="01">
+            <div class="card-head">
+              <span>01</span>
+              <span>GÉNÉRATIF</span>
+            </div>
+            <div class="orb" aria-hidden="true">
+              <div class="orb-ring ring-a"></div>
+              <div class="orb-ring ring-b"></div>
+              <div class="orb-core"></div>
+            </div>
+            <div class="card-foot">
+              <h3>Formes vivantes</h3>
+              <span>↗</span>
+            </div>
           </article>
-          <article class="card card-dark">
-            <div class="card-head"><span>02</span><span>INTERACTIF</span></div>
-            <div class="grid-visual" aria-hidden="true"><div class="cursor cursor-a"></div><div class="cursor cursor-b"></div><div class="cursor cursor-c"></div></div>
-            <div class="card-foot"><h3>Espaces sensibles</h3><span>↗</span></div>
+
+          <article class="card card-dark" data-project="02">
+            <div class="card-head">
+              <span>02</span>
+              <span>INTERACTIF</span>
+            </div>
+            <div class="grid-visual" aria-hidden="true">
+              <div class="cursor cursor-a"></div>
+              <div class="cursor cursor-b"></div>
+              <div class="cursor cursor-c"></div>
+            </div>
+            <div class="card-foot">
+              <h3>Espaces sensibles</h3>
+              <span>↗</span>
+            </div>
           </article>
         </div>
       </section>
     </main>
-    <nav class="nav-panel" aria-label="Navigation principale"><a href="#">Accueil</a><a href="#experiments">Expériences</a><a href="mailto:hello@charlie.design">Contact</a></nav>
+
+    <nav class="nav-panel" aria-label="Navigation principale">
+      <a href="#">Accueil</a>
+      <a href="#experiments">Expériences</a>
+      <a href="mailto:hello@charlie.design">Contact</a>
+    </nav>
+
     <script src="./script.js"></script>
   </body>
 </html>
